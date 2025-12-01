@@ -12,7 +12,7 @@
 //                 #1 SYSTEM SETTINGS v0.3
 // ##################################################################
 
-Maps_URL=https://raw.githubusercontent.com/VATSIM-SSA/sectorfile-fasa/refs/heads/main/Plugins/GroundRadar/GRpluginMaps.txt
+Maps_URL=https://raw.githubusercontent.com/Bixno-v2/sectorfile-fasa/refs/heads/main/Plugins/GroundRadar/GRpluginMaps.txt
 Equip_ModeS=WZLCISG
 Equip_ProMode=0
 RawVideo=1
